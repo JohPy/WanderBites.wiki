@@ -1,7 +1,5 @@
 Downloaded assets available under: https://owncloud.neverless.dev/s/nzAaArZdQVLCxb2
 
-Links marked with "X" in the beginning still have to be downloaded (didn't work due to connection timeout and handshake fail)
-
 # Visuals
 
 ## GUI
@@ -29,9 +27,9 @@ Links marked with "X" in the beginning still have to be downloaded (didn't work 
 ## Fonts
 * https://ggbot.itch.io/kurland-font
 > Free to use entirely (https://openfontlicense.org)
-* X https://amorphous.itch.io/beholden
+* https://amorphous.itch.io/beholden
 > Free to use entirely (https://openfontlicense.org)
-* X https://ggbot.itch.io/ggbotnet-fonts-cc0
+* https://ggbot.itch.io/ggbotnet-fonts-cc0
 > CC0 1.0 Universal (public domain)
 > also available on GitHub: https://github.com/ggbotnet/fonts-cc0
 * https://ggbot.itch.io/ignotum-font
@@ -45,7 +43,7 @@ Links marked with "X" in the beginning still have to be downloaded (didn't work 
 * > https://pixabay.com/de/
 * > https://www.pexels.com/de-de/
 
-* X https://spiralatlas.itch.io/house-visual-novel-backgrounds
+* https://spiralatlas.itch.io/house-visual-novel-backgrounds
 > Credits must be given
 
 # Sound
